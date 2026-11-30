@@ -46,7 +46,6 @@ environment:
 <div align="center">
   <img src="https://img.shields.io/badge/VHDL-161B22?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/ESP32-161B22?style=flat-square&logo=espressif&logoColor=white" />
-  <img src="https://img.shields.io/badge/Intel_Quartus-161B22?style=flat-square&logo=intel&logoColor=white" />
   <img src="https://img.shields.io/badge/DaVinci_Resolve-161B22?style=flat-square&logo=davinciresolve&logoColor=white" />
   <img src="https://img.shields.io/badge/Fusion_360-161B22?style=flat-square&logo=autodesk&logoColor=white" />
   <img src="https://img.shields.io/badge/PowerShell-161B22?style=flat-square&logo=powershell&logoColor=white" />
