@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=F0F6FC&center=true&vCenter=true&width=650&lines=swirik+%2F%2F+Matt+Celeste;Computer+Engineering+%26+Embedded+Systems;Automation%2C+Motion+%26+Creative+Tooling" alt="Swirik Header" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=F0F6FC&center=true&vCenter=true&width=650&lines=+Matt+Jeferson+Celeste;Computer+Engineering+%26+Embedded+Systems;Automation%2C+Motion+%26+Creative+Tooling" alt="Swirik Header" />
   <p>
-    Building across silicon, scripts, and timelines — from FPGA/embedded hardware to desktop tools and video pipelines.
+    Building across silicon, scripts, and timelines — from embedded hardware to desktop tools and video pipelines.
   </p>
   <p>
     <a href="mailto:mattjefersonceleste@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=white&borderColor=30363D" alt="Email" /></a>
@@ -12,10 +12,8 @@
 
 ---
 
-### `whoami.yml`
-
 ```yaml
-name: Matt Jeferson Celeste (Swirik)
+name: Matt Jeferson Celeste
 role: Computer Engineering Student & Freelance Motion Designer
 focus:
   hardware:
@@ -63,8 +61,7 @@ environment:
 | :--- | :--- | :--- |
 | **InstaGrid** | Automated grid-layout & tile-animation plugin for Premiere Pro | ExtendScript, CEP, JS |
 | **Discrete-Logic Hardware** | Custom PCB sensor & counter circuits (zero microcontroller) | 74LS/HC Logic, Analog Comparators, EasyEDA |
-| **DE10-Lite FPGA Builds** | VGA games, sensor interfaces & Quartus QSF pin-mapping tools | VHDL, Python, CustomTkinter |
-| **Workflow Automation** | Media ingest GUIs, Flow Launcher themes & desktop utilities | PowerShell, Python, AutoHotkey |
+| **Workflow Automation** | Media ingest GUIs & desktop utilities | PowerShell, Python, AutoHotkey |
 
 ---
 
