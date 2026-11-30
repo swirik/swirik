@@ -19,7 +19,7 @@ name: Matt Jeferson Celeste (Swirik)
 role: Computer Engineering Student & Freelance Motion Designer
 focus:
   hardware:
-    - FPGA (VHDL / Intel MAX 10)
+    - FPGA 
     - Embedded Systems (ESP32 / Arduino)
     - Discrete Digital Logic & Custom PCBs
   software:
@@ -32,7 +32,7 @@ focus:
     - 3D CAD & UI Design (Fusion 360, Figma)
 environment:
   os: [Windows 11, Ubuntu, iOS]
-  editors: [VS Code, Quartus Prime, IntelliJ, CLion, PyCharm]
+  editors: [VS Code, IntelliJ, CLion, PyCharm]
 ```
 
 ---
